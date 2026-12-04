@@ -341,3 +341,26 @@ table.tabla{width:100%;border-collapse:collapse;font-size:15px;color:#3a2208}
 .codigo-caja small{font-size:12px;color:#8a6a4a}
 a.wbtn{text-decoration:none;display:flex;align-items:center;justify-content:center}
 .saludo > span:last-child{display:flex;gap:4px}
+/* torneos manejados por el administrador */
+.pildora{display:inline-block;vertical-align:2px;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;
+  border-radius:20px;padding:2px 8px;border:1px solid;text-shadow:none;white-space:nowrap}
+.pildora.espera{background:#fff1c9;color:#8a5a08;border-color:#d9a63a}
+.pildora.juego{background:#dff0d8;color:#2e6b2a;border-color:#7cb56f}
+.pildora.fin{background:#eee4d6;color:#6d5a45;border-color:#b9a58a}
+h2 .pildora{font-size:11px;vertical-align:4px}
+.estado-torneo{display:block;border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.35;text-align:left;border:1.5px solid}
+.estado-torneo b{display:block;width:100%;font-size:15px;margin-bottom:2px}
+.estado-torneo.pend{background:#fff6dc;border-color:#d9a63a;color:#6b4a10}
+.estado-torneo.fin{background:#f4ece0;border-color:#b9a58a;color:#5a4632}
+.admin-torneo{border:2px dashed #8a5a2a;border-radius:12px;padding:8px 10px 10px;background:#fffaf0aa;display:flex;flex-direction:column;gap:8px;text-align:left}
+.admin-torneo.confirmar{border-style:solid;border-color:#a8241f;background:#fff0ec}
+.adm-tit{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#8a5a2a}
+.adm-tit::before{content:"🔑 "}
+.adm-txt{font-size:13px;line-height:1.35;color:#4a3222}
+.admin-torneo .wbtn{margin:0;padding:10px 12px;font-size:17px}
+.wbtn.rojo{background:linear-gradient(#e0574d,#a8241f);color:#fff;border-color:#6a140f;text-shadow:0 1px 0 #6a140f;box-shadow:inset 0 1px 0 #fff4,0 4px 0 #6a140f}
+.tag-cortado{display:inline-block;font-size:10px;color:#6d5a45;border:1px dashed #9a8466;border-radius:6px;padding:2px 4px;white-space:nowrap}
+.yojuego{display:flex;align-items:center;gap:12px;padding:8px 6px;font-size:17px;cursor:pointer;border:1.5px solid #c9a96a;border-radius:10px;background:#fff8}
+.yojuego input{width:22px;height:22px;accent-color:#c98f1e}
+.campeon.sin{background:#eee4d6;color:#6d5a45;font-size:15px}
+#tvCampeon:empty,#tvEstado:empty,#tvAdmin:empty{display:none}
