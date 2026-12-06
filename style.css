@@ -366,3 +366,7 @@ h2 .pildora{font-size:11px;vertical-align:4px}
 #tvCampeon:empty,#tvEstado:empty,#tvAdmin:empty{display:none}
 .banner .brow b.buenas{white-space:nowrap;font-size:20px;font-style:italic;color:#7a5a3a}
 .banner .brow span{white-space:nowrap}
+.banner .muestra{display:flex;justify-content:center;gap:10px;margin-top:4px}
+.banner .muestra img{width:70px;border-radius:6px;box-shadow:0 3px 8px #0006}
+.banner .bsub{font-size:16px;color:#6d4a2a;margin:-2px 0 8px}
+.banner .bsub b{font-size:24px;color:#5a2a10;font-weight:400}
