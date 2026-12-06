@@ -364,3 +364,5 @@ h2 .pildora{font-size:11px;vertical-align:4px}
 .yojuego input{width:22px;height:22px;accent-color:#c98f1e}
 .campeon.sin{background:#eee4d6;color:#6d5a45;font-size:15px}
 #tvCampeon:empty,#tvEstado:empty,#tvAdmin:empty{display:none}
+.banner .brow b.buenas{white-space:nowrap;font-size:20px;font-style:italic;color:#7a5a3a}
+.banner .brow span{white-space:nowrap}
