@@ -372,3 +372,38 @@ h2 .pildora{font-size:11px;vertical-align:4px}
 .banner .bsub b{font-size:24px;color:#5a2a10;font-weight:400}
 .partido em.rec{color:#2e6b8a;white-space:nowrap}
 .res small .rec{color:#2e6b8a;font-weight:700}
+/* cruces */
+.pestanas .punto{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c0392b;vertical-align:2px;margin-left:2px}
+.cruces{display:flex;flex-direction:column;gap:8px}
+.cruce{border:1.5px solid #c9a96a;border-radius:10px;background:#fffaf0;overflow:hidden;text-align:left}
+.cruce.mio{border-color:#c98f1e;box-shadow:0 0 0 2px #f2c14e66}
+.cruce.final{border-width:2px;border-color:#b8860b;background:linear-gradient(#fff8e1,#fff3c4)}
+.cr-fila{display:flex;align-items:center;gap:8px;padding:6px 10px;font-size:15px;color:#4a2a10}
+.cr-fila + .cr-fila{border-top:1px dashed #d9c39a}
+.cr-fila .sem{width:24px;font-size:12px;color:#8a6a4a;text-align:right}
+.cr-fila .nom{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr-fila .nom small{color:#8a6a4a;font-size:11px}
+.cr-fila .nom em{color:#a08a6a;font-style:italic}
+.cr-fila b{min-width:22px;text-align:right;font-size:16px;font-weight:400;color:#5a2a10}
+.cr-fila.gana .nom,.cr-fila.gana b{font-weight:700;color:#2e6b2a}
+.cr-fila.pierde{opacity:.6}
+.cr-pie{display:flex;align-items:center;gap:8px;padding:5px 10px 7px;font-size:12px;color:#8a6a4a;background:#f6ecd8}
+.cr-pie:empty{display:none}
+.cr-pie em{font-style:normal}
+.cr-pie em.rec{color:#2e6b8a}
+.mini.ancho{width:auto!important;padding:4px 10px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-size:13px}
+.mini.ancho svg{width:16px;height:16px}
+.podio{display:flex;flex-direction:column;gap:6px;margin-bottom:4px}
+.podio div{border-radius:10px;padding:8px 10px;font-size:13px;display:flex;justify-content:space-between;align-items:center}
+.podio b{font-size:18px}
+.podio .oro{background:linear-gradient(#ffe9a3,#f2c14e);color:#5a3a00;border:1.5px solid #b8860b}
+.podio .plata{background:linear-gradient(#f2f2f2,#d9d9d9);color:#444;border:1.5px solid #9a9a9a}
+.llaves{display:flex;flex-direction:column;gap:4px}
+.llave{display:flex;align-items:center;gap:6px;font-size:13px;background:#fff;border:1px solid #e2c48a;border-radius:8px;padding:4px 8px}
+.llave span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.llave span:last-child{text-align:right}
+.llave i{font-style:normal;color:#a08a6a;font-size:11px}
+.pestanas.tres button{white-space:nowrap;font-size:15px;padding-left:4px;padding-right:4px}
+.cr-serie{display:flex;flex-wrap:wrap;gap:4px 10px;padding:4px 10px;font-size:12px;color:#6d4a2a;border-top:1px dashed #d9c39a;background:#fff8e6}
+.cr-serie span:first-child{font-weight:700;color:#8a5a2a}
+.cr-serie .pj.vivo{color:#2e6b8a}
