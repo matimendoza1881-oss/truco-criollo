@@ -407,3 +407,4 @@ h2 .pildora{font-size:11px;vertical-align:4px}
 .cr-serie{display:flex;flex-wrap:wrap;gap:4px 10px;padding:4px 10px;font-size:12px;color:#6d4a2a;border-top:1px dashed #d9c39a;background:#fff8e6}
 .cr-serie span:first-child{font-weight:700;color:#8a5a2a}
 .cr-serie .pj.vivo{color:#2e6b8a}
+.sub.definida{background:#fff3c4;border:1.5px solid #d9a63a;border-radius:10px;padding:6px 10px;color:#6a4400}
