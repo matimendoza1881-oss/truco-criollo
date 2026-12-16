@@ -408,3 +408,48 @@ h2 .pildora{font-size:11px;vertical-align:4px}
 .cr-serie span:first-child{font-weight:700;color:#8a5a2a}
 .cr-serie .pj.vivo{color:#2e6b8a}
 .sub.definida{background:#fff3c4;border:1.5px solid #d9a63a;border-radius:10px;padding:6px 10px;color:#6a4400}
+
+/* ===== ranking histórico ===== */
+.rk-podio{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:6px 0 2px}
+.pod{appearance:none;border:0;background:none;font:inherit;color:#3a2208;cursor:pointer;display:flex;flex-direction:column;align-items:center;width:31%;padding:0}
+.pod .corona{margin-bottom:-2px}
+.pod b{font-weight:400;font-size:15px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:3px}
+.pod small{font-size:13px;color:#6a4a2a}
+.ava{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;color:#2a1a12;border:3px solid #fff8;background:#d6cbb6}
+.ava.grande{width:68px;height:68px;font-size:28px;flex:none;background:#f2c14e}
+.pod.p1 .ava{width:58px;height:58px;font-size:24px;background:#f2c14e;border-color:#fff3c4}
+.pod.p2 .ava{background:#c9d2dc;border-color:#e8eef4}
+.pod.p3 .ava{background:#d49a6a;border-color:#f0c9a4}
+.pod .base{width:100%;margin-top:5px;border-radius:9px 9px 0 0;color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:24px;text-shadow:0 1px 2px #0006}
+.pod.p1 .base{height:78px;font-size:30px;background:linear-gradient(#e2a72e,#a36d12)}
+.pod.p2 .base{height:54px;background:linear-gradient(#8a98a8,#5f6c7a)}
+.pod.p3 .base{height:38px;background:linear-gradient(#a8703f,#74461f)}
+.pod.yo .ava{box-shadow:0 0 0 3px #a8241f}
+.pod.yo b{color:#7a2a10}
+table.rank{margin-top:0}
+.tabla tr.clic{cursor:pointer}
+.tabla.rank td:first-child{width:30px;color:#5a2a10;font-size:16px}
+.rank-pie{display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding:8px 12px;border-radius:10px;background:#f2c14e40;color:#3a2208}
+.rank-pie b{font-weight:400;font-size:19px;color:#5a2a10}
+/* perfil */
+.pf-cab{display:flex;align-items:center;gap:14px;text-align:left}
+.pf-nom{font-size:26px;color:#3a2208;line-height:1.1}
+.pf-cab small{font-size:14px;color:#6a4a2a}
+.pf-cajas{display:flex;gap:8px;margin:12px 0 4px}
+.pf-caja{flex:1;border:2px solid #b48a4a;background:#fff9;border-radius:12px;padding:8px 4px;text-align:center}
+.pf-caja b{display:block;font-weight:400;font-size:22px;color:#5a2a10}
+.pf-caja small{font-size:11px;color:#6a4a2a}
+.pf-cara{margin-top:10px;text-align:left}
+.pf-cara h3{margin:0 0 6px;font-weight:400;font-size:18px;color:#5a2a10}
+.pf-marc{display:flex;justify-content:space-between;align-items:flex-end}
+.pf-marc>div{text-align:center}
+.pf-marc b{display:block;font-weight:400;font-size:42px;line-height:1}
+.pf-marc b.g{color:#2e6b2a} .pf-marc b.p{color:#a8241f}
+.pf-marc small{font-size:12px;color:#5e4128}
+.pf-marc>span{font-size:13px;color:#5e4128;padding-bottom:4px}
+.pf-barra{display:flex;height:12px;margin:8px 0;border-radius:6px;overflow:hidden}
+.pf-barra i{background:#2e6b2a} .pf-barra u{background:#a8241f;text-decoration:none}
+.pf-et{display:block;font-size:12px;color:#6a4a2a;margin-top:6px}
+.pf-ult{display:flex;gap:8px;margin-top:4px}
+.pf-ult span{width:32px;height:32px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.pf-ult .g{background:#2e6b2a} .pf-ult .p{background:#a8241f}
