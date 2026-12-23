@@ -393,6 +393,33 @@ h2 .pildora{font-size:11px;vertical-align:4px}
 .cr-pie em.rec{color:#2e6b8a}
 .mini.ancho{width:auto!important;padding:4px 10px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-size:13px}
 .mini.ancho svg{width:16px;height:16px}
+/* llave de cruces dibujada */
+.ll-tits{display:flex;gap:14px;margin-top:10px}
+.ll-tits span{flex:1;min-width:0;font-size:11px;color:#8a6a4a;text-transform:uppercase;letter-spacing:1px}
+.ll-cuadro{display:flex;gap:14px;align-items:stretch;margin-top:4px}
+.ll-col{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-around;gap:8px;position:relative}
+.ll-par{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:8px;position:relative}
+.ll-par::after{content:"";position:absolute;right:-8px;top:25%;height:50%;width:2px;background:#c9a96a}
+.ll-par::before{content:"";position:absolute;right:-14px;top:50%;margin-top:-1px;width:7px;height:2px;background:#c9a96a}
+.ll-par>.ll-m::after{content:"";position:absolute;right:-8px;top:50%;margin-top:-1px;width:8px;height:2px;background:#c9a96a}
+.ll-m{position:relative;display:block;width:100%;appearance:none;-webkit-appearance:none;text-align:left;padding:0;
+  font:inherit;color:inherit;cursor:pointer;border:1.5px solid #c9a96a;border-radius:9px;background:#fffaf0}
+.ll-m.mio{border-color:#c98f1e;box-shadow:0 0 0 2px #f2c14e66}
+.ll-m.abierto{border-color:#8a5a1a;box-shadow:0 0 0 2px #c98f1e66}
+.ll-m .cr-fila{padding:5px 7px;font-size:13px;gap:5px}
+.ll-m .cr-fila .sem{flex:0 0 17px;width:17px;font-size:10px}
+.ll-m .cr-fila .nom{flex:1 1 auto;min-width:0}
+.ll-m .cr-fila b{display:none}
+
+.ll-final{margin-top:4px;border:2px solid #b8860b;border-radius:10px;overflow:hidden;
+  background:linear-gradient(#fff8e1,#fff3c4);text-align:left}
+.ll-final.mio{box-shadow:0 0 0 2px #f2c14e66}
+.ll-det{margin-top:12px;border:1.5px solid #c98f1e;border-radius:10px;overflow:hidden;background:#fffaf0;text-align:left}
+.ll-m:has(.ll-est) .cr-fila:first-child{padding-right:19px}
+.ll-est{position:absolute;top:3px;right:5px;font-style:normal;font-size:11px;line-height:1}
+.ll-est.jugando{color:#2e6b2a}
+.ll-est.cortado{color:#2e6b8a}
+.ll-det-tit{font-size:11px;color:#8a6a4a;text-transform:uppercase;letter-spacing:1px;padding:7px 10px 1px}
 .podio{display:flex;flex-direction:column;gap:6px;margin-bottom:4px}
 .podio div{border-radius:10px;padding:8px 10px;font-size:13px;display:flex;justify-content:space-between;align-items:center}
 .podio b{font-size:18px}
