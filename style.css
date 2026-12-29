@@ -393,6 +393,24 @@ h2 .pildora{font-size:11px;vertical-align:4px}
 .cr-pie em.rec{color:#2e6b8a}
 .mini.ancho{width:auto!important;padding:4px 10px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-size:13px}
 .mini.ancho svg{width:16px;height:16px}
+/* insignias del perfil */
+.pf-ins{margin-top:14px;background:linear-gradient(#fbf3dc,#ecdcb6);border-radius:14px;
+  box-shadow:inset 0 0 0 3px #c9a96a,inset 0 0 0 5px #fbf3dc;padding:14px 16px;color:#2a1a12}
+.pf-ins h3{margin:0 0 12px;font-size:19px;font-weight:400;color:#5a2a10;display:flex;
+  align-items:baseline;justify-content:space-between}
+.pf-ins h3 span{font-size:13px;color:#7a5c3a}
+.ins-grilla{display:flex;flex-wrap:wrap;gap:12px 10px}
+.ins{width:calc(33.333% - 7px);text-align:center}
+.ins-m{position:relative;width:58px;height:58px;margin:0 auto;border-radius:50%;display:flex;
+  align-items:center;justify-content:center;font-size:27px;
+  background:linear-gradient(#fdeeb4,#f0c94f);box-shadow:0 0 0 2.5px #c98f1e,0 2px 5px rgba(90,60,10,.3)}
+.ins-m i{position:absolute;right:-3px;bottom:-3px;min-width:21px;height:21px;border-radius:11px;
+  background:#5a2a10;color:#fdf1d2;font-size:12px;font-style:normal;display:flex;
+  align-items:center;justify-content:center;padding:0 5px}
+.ins b{display:block;font-size:12px;font-weight:400;margin-top:5px;color:#4a2a10;line-height:1.25}
+.ins small{display:block;font-size:11px;color:#7a5c3a}
+.ins.no{opacity:.52}
+.ins.no .ins-m{background:#e2d3ae;box-shadow:inset 0 0 0 2px #bda578;filter:grayscale(1);font-size:25px}
 /* hazañas del torneo */
 .hazanas{display:flex;flex-direction:column;gap:8px;margin-top:4px}
 .hz{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:10px;
